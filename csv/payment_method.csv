@@ -1,0 +1,4 @@
+payment_method_id,method_name,method_type,created_at,updated_at
+1,BCA,Non-tunai (bank),2025-01-01 00:00:00,2025-01-01 00:00:00
+2,Cash,Tunai,2025-01-01 00:00:00,2025-01-01 00:00:00
+3,GoFood,Platform pesan-antar,2025-01-01 00:00:00,2025-01-01 00:00:00

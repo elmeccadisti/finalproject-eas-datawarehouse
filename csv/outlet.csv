@@ -1,0 +1,4 @@
+outlet_id,outlet_code,outlet_name,is_active,created_at,updated_at
+1,SHOP001,Outlet SHOP001,True,2025-01-01 00:00:00,2025-01-01 00:00:00
+2,SHOP002,Outlet SHOP002,True,2025-01-01 00:00:00,2025-01-01 00:00:00
+3,SHOP003,Outlet SHOP003,True,2025-01-01 00:00:00,2025-01-01 00:00:00
